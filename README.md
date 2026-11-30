@@ -1,4 +1,12 @@
-# RZQuoteGenerator
+# RZ Quote Generator
 This is basically a joke project: a text command that comes up with a random RZRider-coded quote. Have fun with it!
+Requirements: [Firebot v5.66.7 or later](https://firebot.app)
+
+## Installation
+1. Download RZQuoteGenerator.firebotsetup.
+2. Open Firebot.
+3. Navigate to Firebot Setups > Import Firebot Setup.
+4. Select the .firebotsetup file you just downloaded.
+The command should now be added to Firebot.
 
 The randomization comes from the following [API](https://random-word-api.herokuapp.com/home), but all code was done by me. Absolutely zero generative AI was used in any part of this.
