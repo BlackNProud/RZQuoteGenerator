@@ -1,6 +1,6 @@
 # RZ Quote Generator
 This is basically a joke project: a text command that comes up with a random RZRider-coded quote. Have fun with it!
-Requirements: [Firebot v5.66.7 or later](https://firebot.app)
+- Requirements: [Firebot v5.66.7 or later](https://firebot.app)
 
 ## Installation
 1. Download RZQuoteGenerator.firebotsetup.
