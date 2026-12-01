@@ -16,4 +16,5 @@ The command and dataset should now be added to Firebot.
 ## Credits
 - jomyjomyy for the dataset used in the new version
 - RZRider for inspiring this entire thing
+
 Absolutely zero generative AI was used in any part of this.
